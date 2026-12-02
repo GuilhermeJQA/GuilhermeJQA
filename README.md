@@ -42,9 +42,9 @@ const guilherme = {
 <hr/>
 <h3>📊 GitHub</h3>
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GuilhermeJQA&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=github_dark&title_color=00bfbf&icon_color=00bfbf&bg_color=0d1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuilhermeJQA&layout=compact&langs_count=8&hide_border=true&theme=github_dark&title_color=00bfbf&bg_color=0d1117" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GuilhermeJQA&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GuilhermeJQA&theme=github_dark" />
   <br/>
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=GuilhermeJQA&bg_color=0d1117&color=c9d1d9&line=00bfbf&point=ffffff&area=true&area_color=00bfbf&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=GuilhermeJQA&background=0d1117&border=30363d&ring=00bfbf&fire=00bfbf&currStreakLabel=00bfbf&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&stroke=30363d&locale=pt_BR" />
 </div>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00bfbf,100:0d1117&height=120&section=footer" />
